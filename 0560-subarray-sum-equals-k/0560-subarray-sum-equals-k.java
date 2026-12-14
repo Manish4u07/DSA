@@ -1,20 +1,17 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-
-        map.put(0, 1);
-
-        int sum = 0;
-        int count = 0;
-
+        HashMap<Integer, Integer> sumCountMap = new HashMap<>();
+        sumCountMap.put(0, 1);
+        int prefixSum = 0;
+        int result = 0;
         for (int num : nums) {
-            sum += num;
+            prefixSum += num;
+            if (sumCountMap.containsKey(prefixSum - k)) {
+                result += sumCountMap.get(prefixSum - k);
+            }
 
-            count += map.getOrDefault(sum - k, 0);
-
-            map.put(sum, map.getOrDefault(sum, 0) + 1);
+            sumCountMap.put(prefixSum, sumCountMap.getOrDefault(prefixSum, 0) + 1);
         }
-
-        return count;
+        return result;
     }
 }
