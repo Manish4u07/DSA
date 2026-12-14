@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Manish4u07/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Manish4u07/DSA/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Manish4u07/DSA/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/Manish4u07/DSA/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Manish4u07/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manish4u07/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0303-range-sum-query-immutable](https://github.com/Manish4u07/DSA/tree/master/0303-range-sum-query-immutable) |
@@ -81,4 +82,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Manish4u07/DSA/tree/master/0303-range-sum-query-immutable) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manish4u07/DSA/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manish4u07/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
