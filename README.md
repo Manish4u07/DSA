@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Manish4u07/DSA/tree/master/0009-palindrome-number) |
+| [3894-traffic-signal-color](https://github.com/Manish4u07/DSA/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Manish4u07/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Manish4u07/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manish4u07/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/Manish4u07/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Manish4u07/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manish4u07/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Manish4u07/DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
